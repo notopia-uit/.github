@@ -5,7 +5,7 @@
 **Markdown notes with real-time collaboration and graph view.**
 
 [![Docs](https://img.shields.io/badge/docs-blue?style=for-the-badge&logo=gitbook)](https://notopia-uit.github.io/notopia/)
-[![API Reference](https://img.shields.io/badge/api-green?style=for-the-badge&logo=openapiinitiative)](https://notopia-uit.github.io/notopia/api/index.html)
+[![API Reference](https://img.shields.io/badge/api-6BA539?style=for-the-badge&logo=openapiinitiative&logoColor=white)](https://notopia-uit.github.io/notopia/api/index.html)
 
 </div>
 
